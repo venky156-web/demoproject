@@ -1,2 +1,2 @@
 echo"welcome to the demo project."
-echo"this is my first"
+echo"this is my first project"
